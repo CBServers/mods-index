@@ -1,0 +1,74 @@
+{
+    "id": "zm_stairway_to_hell",
+    "type": "map",
+    "name": "Stairway to Hell",
+    "author": "Shep, Ping998",
+    "version": "1.4",
+    "description": "Ping998's Black Ops custom zombies map Stairway to Hell, ported to BO2 by Shep from HomerJay42's Black Ops version.\n\n[list][*]All 11 floors, each opened by a door as you climb[*]11 perk machines, including PhD Flopper, Electric Cherry and Vulture Aid[*]14 Black Ops 1 guns in the Mystery Box, plus the Thundergun, Wave Gun and Scavenger[*]Mob of the Dead zombies, with Brutus, leaper and panzer special rounds[*]The power switch, gravity lever, buyable ending and hidden perk bottle easter egg[/list]\n\nLoad Stairway to Hell from Mods, then start a TranZit (Classic) game: the mod replaces TranZit's map while it is loaded.",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "files": [
+        {
+            "path": "mods/zm_StairwayToHell/CHANGELOG.md",
+            "size": 6711,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/CHANGELOG.md"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/CREDITS.txt",
+            "size": 455,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/CREDITS.txt"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/mod.ff",
+            "size": 110080,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/mod.ff"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/mod.json",
+            "size": 347,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/mod.json"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/README.md",
+            "size": 2063,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/README.md"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zm_transit.ff",
+            "size": 164036544,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zm_transit.ff"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zm_transit_patch.ff",
+            "size": 724992,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zm_transit_patch.ff"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zmb_kino_ai.all.sabl",
+            "size": 23654080,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_kino_ai.all.sabl"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zmb_kino_ai.all.sabs",
+            "size": 32267248,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_kino_ai.all.sabs"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zmb_kino_music.all.sabs",
+            "size": 41900624,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_kino_music.all.sabs"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zmb_sth_perks.all.sabl",
+            "size": 50004032,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_sth_perks.all.sabl"
+        },
+        {
+            "path": "mods/zm_StairwayToHell/zmb_sth_perks.all.sabs",
+            "size": 70896272,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_sth_perks.all.sabs"
+        }
+    ]
+}
