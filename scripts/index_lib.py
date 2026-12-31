@@ -17,6 +17,7 @@ import xxhash
 ROOT = Path(__file__).resolve().parent.parent
 USER_AGENT = "cb-mods-index/1 (+https://github.com/CBServers/mods-index)"
 CONTENT_FOLDERS = ("mods", "usermaps")
+SCRIPT_ENDINGS = ("gsc", "csc", "gsh")
 ENTRY_FILE = "entry.json"
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 HASH_COMMIT_SUBJECT = "fill hashes"
@@ -64,12 +65,15 @@ class Entry:
     def installed_files(self):
         files = list(self.files)
         for index, archive in enumerate(self.archives):
+            helpers = archive.get("helpers", [])
             for row in self.archive_rows(index):
                 file = {"path": row["path"], "size": row["size"], "archive": index, "member": row["member"]}
                 if "root" in archive:
                     file["root"] = archive["root"]
                 if "hash" in row:
                     file["hash"] = row["hash"]
+                if row["member"] in helpers:
+                    file["helper"] = True
                 files.append(file)
         return files
 
@@ -440,6 +444,39 @@ def check_archives(report, entry, game_config, hosts, lister):
     return ok
 
 
+def check_scripts(report, entry, game_config, installed):
+    """A script entry holds only scripts, in the folders the game's client reads, and at least one that has a switch."""
+    if entry.data["type"] != "script":
+        helpers = any(archive.get("helpers") for archive in entry.archives) or any(file.get("helper") for file in entry.files)
+        if helpers:
+            report.error(entry.source, 'helper and helpers are only for entries of type "script"')
+        return not helpers
+    folders = game_config.get("scriptFolders")
+    if not folders:
+        report.error(entry.source, f"{entry.game} does not load scripts")
+        return False
+    ok = True
+    for index, archive in enumerate(entry.archives):
+        members = {row["member"] for row in entry.archive_rows(index)}
+        if members and set(archive.get("helpers", [])) - members:
+            missing = ", ".join(sorted(set(archive["helpers"]) - members))
+            report.error(archive_where(entry, index), f"helpers lists {missing}, which it does not install")
+            ok = False
+    for file in installed:
+        path = file["path"]
+        if file_root(game_config, file) != game_config["defaultRoot"] or not any(path.lower().startswith(f"{folder}/") for folder in folders):
+            report.error(entry.source, f'"{path}" is not in a folder {entry.game} loads scripts from: {", ".join(folders)}')
+            ok = False
+        elif path.rsplit(".", 1)[-1] not in SCRIPT_ENDINGS:
+            report.error(entry.source, f'"{path}" is not a script; its name must end in lowercase .{", .".join(SCRIPT_ENDINGS)}')
+            ok = False
+    types = game_config.get("scriptTypes", ["gsc"])
+    if installed and not any(not file.get("helper") and file["path"].rsplit(".", 1)[-1] in types for file in installed):
+        report.error(entry.source, "needs at least one script the game loads that is not a helper")
+        ok = False
+    return ok
+
+
 def check_entry(report, entry, games, hosts, schema, lister=None):
     validator = jsonschema.Draft202012Validator(schema)
     schema_errors = sorted(validator.iter_errors(entry.data), key=lambda error: list(error.absolute_path))
@@ -491,6 +528,9 @@ def check_entry(report, entry, games, hosts, schema, lister=None):
             if message:
                 report.error(where, message)
                 ok = False
+
+    if not check_scripts(report, entry, game_config, installed):
+        ok = False
 
     if entry.folder is not None:
         for name in entry.images:
@@ -764,6 +804,8 @@ def dist_item(entry, games, repository, commit, root=ROOT):
             item.update({"archive": file["archive"], "member": file["member"]})
         else:
             item.update({"url": file["url"]} if "url" in file else {"parts": file["parts"]})
+        if file.get("helper"):
+            item["helper"] = True
         files.append(item)
     archives = []
     for archive in entry.archives:
@@ -784,7 +826,7 @@ def dist_item(entry, games, repository, commit, root=ROOT):
         "preview": images[0] if images else None,
         "screenshots": images[1:],
         "size": sum(file["size"] for file in files),
-        "changesGameFiles": not config.get("noGameFilesTag") and any(file["path"].split("/", 1)[0].lower() not in CONTENT_FOLDERS for file in files),
+        "changesGameFiles": entry.data["type"] != "script" and not config.get("noGameFilesTag") and any(file["path"].split("/", 1)[0].lower() not in CONTENT_FOLDERS for file in files),
         "addedAt": added,
         "updatedAt": updated,
         "files": files,

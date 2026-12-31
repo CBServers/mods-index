@@ -81,7 +81,8 @@ Black Ops III uses the Steam Workshop and is not listed here.
 
 - `id`: lowercase letters, numbers, `_` and `-`, up to 64 characters. It must match the folder name and be unique
   for the game.
-- `type`: `map` or `mod`. It only decides where the entry is filtered in the launcher.
+- `type`: `map`, `mod` or `script`. `map` and `mod` only decide where the entry is filtered in the launcher. For
+  `script`, see Scripts.
 - `name`: the title on the card, up to 64 characters.
 - `author`: whoever made it, up to 64 characters.
 - `version`: any text. Change it every time you update your files.
@@ -205,6 +206,48 @@ change between versions: when any file in a zip changes, players download the wh
 
 Leave out `hash` and `contents` on archives. They are filled in after merge, with the hash of every file in the
 zip.
+
+## Scripts
+
+Use `"type": "script"` for loose `.gsc` files the game loads by itself, such as a mod menu that is active in every
+private match. Players turn each script on or off on the Mods page. A mod that players pick in the game's Mods menu
+is a `mod`, even when it holds scripts.
+
+All of the entry's files must be scripts, with lowercase endings (`.gsc`, `.csc`, `.gsh`), inside a folder the
+game loads scripts from:
+
+| Game | Folders |
+|---|---|
+| `mw2` | `userraw/scripts/` |
+| `ghosts` | `iw6/scripts/` |
+| `aw` | `s1/scripts/` |
+| `mwr` | `h1-mod/scripts/` |
+| `iw` | `iw7-mod/custom_scripts/` |
+| `mw2r` | `h2-mod/scripts/`, `scripts/` |
+| `waw` | `raw/scripts/` |
+| `mw3` | `scripts/` |
+| `bo1`, `bo2` | `scripts/`, `raw/scripts/` |
+
+Scripts for one mode go in its subfolder when the game has one, for example `raw/scripts/zm/` on Black Ops II.
+
+If some files are only there because other scripts of the entry include them, mark them as helpers. They get no
+switch of their own and turn on and off with the entry. At least one script must not be a helper.
+
+- In `files`, add `"helper": true` to the file.
+- In an archive, list their names in the zip under `helpers`, as for `exclude`.
+
+```json
+"archives": [
+    {
+        "url": "https://github.com/you/your-repo/releases/download/v1.0/my_menu.zip",
+        "size": 130781,
+        "into": "raw/scripts/zm",
+        "helpers": ["functions.gsc", "weapons.gsc"]
+    }
+]
+```
+
+Only launcher 4 and newer lists scripts.
 
 ## Images
 
