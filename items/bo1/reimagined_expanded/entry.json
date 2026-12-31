@@ -1,0 +1,20 @@
+{
+    "id": "reimagined_expanded",
+    "type": "mod",
+    "name": "Reimagined-Expanded",
+    "author": "Holy_Buckets",
+    "version": "2.0.2",
+    "description": "A Black Ops Zombies mod based on Jbleezy's Reimagined, with a second Pack-a-Punch level and perks that can be upgraded. This is a beta.\n\n[list][*]Double Pack-a-Punch with bullet effects on most weapons[*]Upgraded \"pro\" perks that are permanent and have extra effects[*]Perks from later maps on almost every map[*]Settings for the start round, number of perks and bosses, and a harder Apocalypse mode[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies. Open Settings > Game once from the main menu first: that turns on the health bar, timers and other display options.\n\nFull list of changes: [url=https://github.com/jhw2167/BO1-Reimagined-expanded]github.com/jhw2167/BO1-Reimagined-expanded[/url]",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "archives": [
+        {
+            "url": "https://github.com/jhw2167/BO1-Reimagined-expanded/releases/download/v2.0.2/Reimagined-Expanded-2.0.2.zip",
+            "size": 518405322,
+            "into": "mods",
+            "from": "Call Of Duty Black Ops/mods"
+        }
+    ]
+}
