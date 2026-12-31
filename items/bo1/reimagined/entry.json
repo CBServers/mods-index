@@ -1,0 +1,22 @@
+{
+    "id": "reimagined",
+    "type": "mod",
+    "name": "Reimagined",
+    "author": "Jbleezy",
+    "version": "1.4.1",
+    "description": "A rework of Black Ops Zombies that rebalances weapons, perks, power-ups and zombies on every map, fixes bugs of the original game and adds options.\n\n[list][*]Extra game modes besides survival, including versus modes[*]Round and total timer, enemy counter, health bar and zone names, each with its own setting[*]Unlimited sprint, full speed in every direction and other movement changes[*]Maps restart by themselves after a co-op game[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies. The mod's settings are kept in a file of its own, which a repair sets back to the defaults.\n\nFull list of changes: [url=https://github.com/Jbleezy/BO1-Reimagined]github.com/Jbleezy/BO1-Reimagined[/url]",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "archives": [
+        {
+            "url": "https://github.com/Jbleezy/BO1-Reimagined/releases/download/v1.4.1/BO1-Reimagined.zip",
+            "size": 100029011,
+            "exclude": [
+                "BO_Reimagined.bat",
+                "Call of Duty Black Ops (Reimagined).lnk"
+            ]
+        }
+    ]
+}
