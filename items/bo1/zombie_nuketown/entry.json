@@ -13,26 +13,31 @@
         {
             "path": "mods/Nuketown/mod.arena",
             "size": 122,
+            "hash": "E908809E595CD6B9",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/mod.arena"
         },
         {
             "path": "mods/Nuketown/mod.ff",
             "size": 27105056,
+            "hash": "518727F28264D913",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/mod.ff"
         },
         {
             "path": "mods/Nuketown/zombie_nuketown.ff",
             "size": 65235200,
+            "hash": "FEA64930C648E5C0",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown.ff"
         },
         {
             "path": "mods/Nuketown/zombie_nuketown.iwd",
             "size": 193608011,
+            "hash": "7B7976D58203C12B",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown.iwd"
         },
         {
             "path": "mods/Nuketown/video/zombie_nuketown_load.bik",
             "size": 17456220,
+            "hash": "D3A33EA3CCC3E4CD",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown_load.bik"
         }
     ]

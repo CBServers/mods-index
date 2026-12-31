@@ -13,31 +13,37 @@
         {
             "path": "mods/Perish/mod.ff",
             "size": 96762400,
+            "hash": "C24AE2A460FE492B",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/mod.ff"
         },
         {
             "path": "mods/Perish/mod.json",
             "size": 95,
+            "hash": "B328020C29149AF6",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/mod.json"
         },
         {
             "path": "mods/Perish/zombie_perish.ff",
             "size": 131665728,
+            "hash": "2F49B4E8A92BE5A4",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish.ff"
         },
         {
             "path": "mods/Perish/zombie_perish.iwd",
             "size": 819874391,
+            "hash": "E7AA474383173C2E",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish.iwd"
         },
         {
             "path": "mods/Perish/zombie_perish_vox.iwd",
             "size": 78150032,
+            "hash": "F15A0F19A0126E88",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish_vox.iwd"
         },
         {
             "path": "mods/Perish/video/zombie_perish_load.bik",
             "size": 16179496,
+            "hash": "EA7A64DF5320481C",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish_load.bik"
         }
     ]
