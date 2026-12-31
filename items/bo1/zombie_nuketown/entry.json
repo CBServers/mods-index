@@ -1,0 +1,39 @@
+{
+    "id": "zombie_nuketown",
+    "type": "map",
+    "name": "Welcome to Nuketown",
+    "author": "Stendby, shippuden1592",
+    "version": "1.1",
+    "description": "A custom zombies map set in Nuketown.\n\n[list][*]Game modes: Classic, Gun Game, Sharpshooter and One in the Chamber[*]Perks from Black Ops II and III, and weapons from Modern Warfare 2[*]Bosses from Black Ops II and Black Ops Cold War[*]Paralyzer, Zap Guns and Wave Gun[*]A tactical nuke ending[/list]\n\nLoad Nuketown from Mods in the main menu, then start the map under Zombies. Press Esc if the loading film waits at its end. The first player picks the game options, then Start Game.",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "files": [
+        {
+            "path": "mods/Nuketown/mod.arena",
+            "size": 122,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/mod.arena"
+        },
+        {
+            "path": "mods/Nuketown/mod.ff",
+            "size": 27105056,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/mod.ff"
+        },
+        {
+            "path": "mods/Nuketown/zombie_nuketown.ff",
+            "size": 65235200,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown.ff"
+        },
+        {
+            "path": "mods/Nuketown/zombie_nuketown.iwd",
+            "size": 193608011,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown.iwd"
+        },
+        {
+            "path": "mods/Nuketown/video/zombie_nuketown_load.bik",
+            "size": 17456220,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown_load.bik"
+        }
+    ]
+}
