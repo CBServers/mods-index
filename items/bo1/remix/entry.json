@@ -1,0 +1,21 @@
+{
+    "id": "remix",
+    "type": "mod",
+    "name": "Black Ops Remix",
+    "author": "5and5",
+    "version": "1.7.0",
+    "description": "Changes many parts of Black Ops Zombies to make it faster and more enjoyable, and adds a map of its own, Winter Wunderland (zombie_ww).\n\n[list][*]Zombies run from round 1, and rounds spawn faster[*]Three weapons without Mule Kick[*]Game and round timers, health bar, zone name, zombie counter and drop tracker[*]Fixed schedule for dog, thief and monkey rounds[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies.\n\nFull list of changes: [url=https://github.com/5and5/BO1-Remix]github.com/5and5/BO1-Remix[/url]",
+    "images": [
+        "main.jpg",
+        "winter_wunderland.jpg"
+    ],
+    "requires": [],
+    "archives": [
+        {
+            "url": "https://github.com/5and5/BO1-Remix/releases/download/v1.7.0/BO1-Remix.zip",
+            "size": 167470027,
+            "into": "mods",
+            "from": "mods"
+        }
+    ]
+}
