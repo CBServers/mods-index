@@ -15,7 +15,52 @@
             "url": "https://github.com/5and5/BO1-Remix/releases/download/v1.7.0/BO1-Remix.zip",
             "size": 167470027,
             "into": "mods",
-            "from": "mods"
+            "from": "mods",
+            "hash": "60F48CD269C2E466",
+            "contents": [
+                {
+                    "member": "mods/Remix/mod.arena",
+                    "path": "mods/Remix/mod.arena",
+                    "size": 111,
+                    "hash": "D2E06138A6CC60F9"
+                },
+                {
+                    "member": "mods/Remix/mod.ff",
+                    "path": "mods/Remix/mod.ff",
+                    "size": 13346112,
+                    "hash": "06D865430538273D"
+                },
+                {
+                    "member": "mods/Remix/mod.json",
+                    "path": "mods/Remix/mod.json",
+                    "size": 49,
+                    "hash": "FF1ED46D618C8986"
+                },
+                {
+                    "member": "mods/Remix/Remix.iwd",
+                    "path": "mods/Remix/Remix.iwd",
+                    "size": 25337273,
+                    "hash": "06EA717FBBC66AE4"
+                },
+                {
+                    "member": "mods/Remix/video/zombie_ww_load.bik",
+                    "path": "mods/Remix/video/zombie_ww_load.bik",
+                    "size": 632080,
+                    "hash": "65A0C5FB6A9BF728"
+                },
+                {
+                    "member": "mods/Remix/winter_wunderland.iwd",
+                    "path": "mods/Remix/winter_wunderland.iwd",
+                    "size": 97815002,
+                    "hash": "63597FAD279610A9"
+                },
+                {
+                    "member": "mods/Remix/zombie_ww.ff",
+                    "path": "mods/Remix/zombie_ww.ff",
+                    "size": 31109568,
+                    "hash": "FFDCE5E4D16A8AE0"
+                }
+            ]
         }
     ]
 }

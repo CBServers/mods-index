@@ -14,7 +14,22 @@
             "url": "https://github.com/jhw2167/BO1-Reimagined-expanded/releases/download/v2.0.2/Reimagined-Expanded-2.0.2.zip",
             "size": 518405322,
             "into": "mods",
-            "from": "Call Of Duty Black Ops/mods"
+            "from": "Call Of Duty Black Ops/mods",
+            "hash": "28EAB52FD10D1ADD",
+            "contents": [
+                {
+                    "member": "Call Of Duty Black Ops/mods/Reimagined-Expanded/mod.ff",
+                    "path": "mods/Reimagined-Expanded/mod.ff",
+                    "size": 42890112,
+                    "hash": "E54A8EE7F86FD048"
+                },
+                {
+                    "member": "Call Of Duty Black Ops/mods/Reimagined-Expanded/Reimagined-Expanded.iwd",
+                    "path": "mods/Reimagined-Expanded/Reimagined-Expanded.iwd",
+                    "size": 477037623,
+                    "hash": "A618F29E91CC734E"
+                }
+            ]
         }
     ]
 }

@@ -16,6 +16,33 @@
             "exclude": [
                 "BO_Reimagined.bat",
                 "Call of Duty Black Ops (Reimagined).lnk"
+            ],
+            "hash": "9BC994C5523D3F1A",
+            "contents": [
+                {
+                    "member": "mods/Reimagined/mod.ff",
+                    "path": "mods/Reimagined/mod.ff",
+                    "size": 38901184,
+                    "hash": "7BA3F6F1FDD0F62F"
+                },
+                {
+                    "member": "mods/Reimagined/mod.json",
+                    "path": "mods/Reimagined/mod.json",
+                    "size": 68,
+                    "hash": "3A06B6DA2EF3F816"
+                },
+                {
+                    "member": "mods/Reimagined/Reimagined.iwd",
+                    "path": "mods/Reimagined/Reimagined.iwd",
+                    "size": 61613299,
+                    "hash": "54584198302F4544"
+                },
+                {
+                    "member": "players/mods/Reimagined/config.cfg",
+                    "path": "players/mods/Reimagined/config.cfg",
+                    "size": 833,
+                    "hash": "FDCC9FDBB89EA083"
+                }
             ]
         }
     ]

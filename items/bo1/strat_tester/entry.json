@@ -16,6 +16,21 @@
             "into": "mods",
             "exclude": [
                 "Strat Tester/BO_StratTester.bat"
+            ],
+            "hash": "BBFDCB0BAE46509C",
+            "contents": [
+                {
+                    "member": "Strat Tester/mod.ff",
+                    "path": "mods/Strat Tester/mod.ff",
+                    "size": 276192,
+                    "hash": "661FFAF6124EF46C"
+                },
+                {
+                    "member": "Strat Tester/mod.json",
+                    "path": "mods/Strat Tester/mod.json",
+                    "size": 45,
+                    "hash": "ED9557A8EBD2F8ED"
+                }
             ]
         }
     ]

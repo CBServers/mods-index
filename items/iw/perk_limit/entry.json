@@ -12,7 +12,34 @@
     "archives": [
         {
             "url": "https://github.com/ShawnDuPreez/cb-mods/releases/download/iw-v1.0/iw-perk-limit.zip",
-            "size": 12580
+            "size": 12580,
+            "hash": "CC006C80C47BC89B",
+            "contents": [
+                {
+                    "member": "iw7-mod/ui_scripts/PerkLimit/__init__.lua",
+                    "path": "iw7-mod/ui_scripts/PerkLimit/__init__.lua",
+                    "size": 11907,
+                    "hash": "E6F610ABEEC86FE2"
+                },
+                {
+                    "member": "mods/perk_limit/custom_scripts/cp/perk_limit.gsc",
+                    "path": "mods/perk_limit/custom_scripts/cp/perk_limit.gsc",
+                    "size": 9417,
+                    "hash": "4FBF32758F407443"
+                },
+                {
+                    "member": "mods/perk_limit/desc.txt",
+                    "path": "mods/perk_limit/desc.txt",
+                    "size": 128,
+                    "hash": "0DAFC14F306CA11F"
+                },
+                {
+                    "member": "mods/perk_limit/mod.ff",
+                    "path": "mods/perk_limit/mod.ff",
+                    "size": 6692,
+                    "hash": "2F5750AD9ACA8CC3"
+                }
+            ]
         }
     ]
 }

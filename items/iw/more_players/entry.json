@@ -12,7 +12,52 @@
     "archives": [
         {
             "url": "https://github.com/ShawnDuPreez/cb-mods/releases/download/iw-v1.0/iw-more-players.zip",
-            "size": 24201
+            "size": 24201,
+            "hash": "93F7B0D150503573",
+            "contents": [
+                {
+                    "member": "iw7-mod/ui_scripts/MorePlayers/__init__.lua",
+                    "path": "iw7-mod/ui_scripts/MorePlayers/__init__.lua",
+                    "size": 6656,
+                    "hash": "2A9F4592FDCBDB1C"
+                },
+                {
+                    "member": "iw7-mod/ui_scripts/ZombiesPlayers/__init__.lua",
+                    "path": "iw7-mod/ui_scripts/ZombiesPlayers/__init__.lua",
+                    "size": 5244,
+                    "hash": "65A4F3FAAE521F3B"
+                },
+                {
+                    "member": "mods/more_players/custom_scripts/cp/more_players.gsc",
+                    "path": "mods/more_players/custom_scripts/cp/more_players.gsc",
+                    "size": 52959,
+                    "hash": "AE2F1B2CFEC48A93"
+                },
+                {
+                    "member": "mods/more_players/custom_scripts/cp/scoreboard.gsc",
+                    "path": "mods/more_players/custom_scripts/cp/scoreboard.gsc",
+                    "size": 2512,
+                    "hash": "2175ABE660A61C86"
+                },
+                {
+                    "member": "mods/more_players/custom_scripts/frontend/more_players_lobby.gsc",
+                    "path": "mods/more_players/custom_scripts/frontend/more_players_lobby.gsc",
+                    "size": 817,
+                    "hash": "27AD2DE40D333CFE"
+                },
+                {
+                    "member": "mods/more_players/desc.txt",
+                    "path": "mods/more_players/desc.txt",
+                    "size": 92,
+                    "hash": "2AD49BD471C854DA"
+                },
+                {
+                    "member": "mods/more_players/mod.ff",
+                    "path": "mods/more_players/mod.ff",
+                    "size": 6200,
+                    "hash": "59FC6569D7075C55"
+                }
+            ]
         }
     ]
 }
