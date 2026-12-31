@@ -1,0 +1,336 @@
+{
+  "game": "bo1",
+  "commit": "37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255",
+  "generatedAt": 1798759105,
+  "items": [
+    {
+      "id": "reimagined",
+      "type": "mod",
+      "name": "Reimagined",
+      "author": "Jbleezy",
+      "version": "1.4.1",
+      "description": "A rework of Black Ops Zombies that rebalances weapons, perks, power-ups and zombies on every map, fixes bugs of the original game and adds options.\n\n[list][*]Extra game modes besides survival, including versus modes[*]Round and total timer, enemy counter, health bar and zone names, each with its own setting[*]Unlimited sprint, full speed in every direction and other movement changes[*]Maps restart by themselves after a co-op game[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies. The mod's settings are kept in a file of its own, which a repair sets back to the defaults.\n\nFull list of changes: [url=https://github.com/Jbleezy/BO1-Reimagined]github.com/Jbleezy/BO1-Reimagined[/url]",
+      "requires": [],
+      "preview": "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/reimagined/main.jpg",
+      "screenshots": [],
+      "size": 100515384,
+      "changesGameFiles": true,
+      "addedAt": 1798721158,
+      "updatedAt": 1798721158,
+      "files": [
+        {
+          "root": "storage",
+          "path": "mods/Reimagined/mod.ff",
+          "size": 38901184,
+          "hash": "7BA3F6F1FDD0F62F",
+          "archive": 0,
+          "member": "mods/Reimagined/mod.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Reimagined/mod.json",
+          "size": 68,
+          "hash": "3A06B6DA2EF3F816",
+          "archive": 0,
+          "member": "mods/Reimagined/mod.json"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Reimagined/Reimagined.iwd",
+          "size": 61613299,
+          "hash": "54584198302F4544",
+          "archive": 0,
+          "member": "mods/Reimagined/Reimagined.iwd"
+        },
+        {
+          "root": "storage",
+          "path": "players/mods/Reimagined/config.cfg",
+          "size": 833,
+          "hash": "FDCC9FDBB89EA083",
+          "archive": 0,
+          "member": "players/mods/Reimagined/config.cfg"
+        }
+      ],
+      "archives": [
+        {
+          "url": "https://github.com/Jbleezy/BO1-Reimagined/releases/download/v1.4.1/BO1-Reimagined.zip",
+          "size": 100029011,
+          "hash": "9BC994C5523D3F1A"
+        }
+      ]
+    },
+    {
+      "id": "reimagined_expanded",
+      "type": "mod",
+      "name": "Reimagined-Expanded",
+      "author": "Holy_Buckets",
+      "version": "2.0.2",
+      "description": "A Black Ops Zombies mod based on Jbleezy's Reimagined, with a second Pack-a-Punch level and perks that can be upgraded. This is a beta.\n\n[list][*]Double Pack-a-Punch with bullet effects on most weapons[*]Upgraded \"pro\" perks that are permanent and have extra effects[*]Perks from later maps on almost every map[*]Settings for the start round, number of perks and bosses, and a harder Apocalypse mode[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies. Open Settings > Game once from the main menu first: that turns on the health bar, timers and other display options.\n\nFull list of changes: [url=https://github.com/jhw2167/BO1-Reimagined-expanded]github.com/jhw2167/BO1-Reimagined-expanded[/url]",
+      "requires": [],
+      "preview": "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/reimagined_expanded/main.jpg",
+      "screenshots": [],
+      "size": 519927735,
+      "changesGameFiles": false,
+      "addedAt": 1798721171,
+      "updatedAt": 1798721171,
+      "files": [
+        {
+          "root": "storage",
+          "path": "mods/Reimagined-Expanded/mod.ff",
+          "size": 42890112,
+          "hash": "E54A8EE7F86FD048",
+          "archive": 0,
+          "member": "Call Of Duty Black Ops/mods/Reimagined-Expanded/mod.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Reimagined-Expanded/Reimagined-Expanded.iwd",
+          "size": 477037623,
+          "hash": "A618F29E91CC734E",
+          "archive": 0,
+          "member": "Call Of Duty Black Ops/mods/Reimagined-Expanded/Reimagined-Expanded.iwd"
+        }
+      ],
+      "archives": [
+        {
+          "url": "https://github.com/jhw2167/BO1-Reimagined-expanded/releases/download/v2.0.2/Reimagined-Expanded-2.0.2.zip",
+          "size": 518405322,
+          "hash": "28EAB52FD10D1ADD"
+        }
+      ]
+    },
+    {
+      "id": "remix",
+      "type": "mod",
+      "name": "Black Ops Remix",
+      "author": "5and5",
+      "version": "1.7.0",
+      "description": "Changes many parts of Black Ops Zombies to make it faster and more enjoyable, and adds a map of its own, Winter Wunderland (zombie_ww).\n\n[list][*]Zombies run from round 1, and rounds spawn faster[*]Three weapons without Mule Kick[*]Game and round timers, health bar, zone name, zombie counter and drop tracker[*]Fixed schedule for dog, thief and monkey rounds[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies.\n\nFull list of changes: [url=https://github.com/5and5/BO1-Remix]github.com/5and5/BO1-Remix[/url]",
+      "requires": [],
+      "preview": "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/remix/main.jpg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/remix/winter_wunderland.jpg"
+      ],
+      "size": 168240195,
+      "changesGameFiles": false,
+      "addedAt": 1798721147,
+      "updatedAt": 1798721147,
+      "files": [
+        {
+          "root": "storage",
+          "path": "mods/Remix/mod.arena",
+          "size": 111,
+          "hash": "D2E06138A6CC60F9",
+          "archive": 0,
+          "member": "mods/Remix/mod.arena"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Remix/mod.ff",
+          "size": 13346112,
+          "hash": "06D865430538273D",
+          "archive": 0,
+          "member": "mods/Remix/mod.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Remix/mod.json",
+          "size": 49,
+          "hash": "FF1ED46D618C8986",
+          "archive": 0,
+          "member": "mods/Remix/mod.json"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Remix/Remix.iwd",
+          "size": 25337273,
+          "hash": "06EA717FBBC66AE4",
+          "archive": 0,
+          "member": "mods/Remix/Remix.iwd"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Remix/video/zombie_ww_load.bik",
+          "size": 632080,
+          "hash": "65A0C5FB6A9BF728",
+          "archive": 0,
+          "member": "mods/Remix/video/zombie_ww_load.bik"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Remix/winter_wunderland.iwd",
+          "size": 97815002,
+          "hash": "63597FAD279610A9",
+          "archive": 0,
+          "member": "mods/Remix/winter_wunderland.iwd"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Remix/zombie_ww.ff",
+          "size": 31109568,
+          "hash": "FFDCE5E4D16A8AE0",
+          "archive": 0,
+          "member": "mods/Remix/zombie_ww.ff"
+        }
+      ],
+      "archives": [
+        {
+          "url": "https://github.com/5and5/BO1-Remix/releases/download/v1.7.0/BO1-Remix.zip",
+          "size": 167470027,
+          "hash": "60F48CD269C2E466"
+        }
+      ]
+    },
+    {
+      "id": "strat_tester",
+      "type": "mod",
+      "name": "Strat Tester",
+      "author": "TTS4life, 5and5, lveez, Zi0",
+      "version": "2.4",
+      "description": "A practice mod for Black Ops Zombies: set up a round, loadout and map state, then try a strategy.\n\n[list][*]Pick the start round, with a delay before it begins[*]500,000 points, and weapons and perks on spawn[*]Power, doors, barriers, Mystery Box location and power-ups under your control[*]Timers, zombies left, seconds per horde, health bar and zone name[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies. Some settings need a level restart.\n\nAll features and console commands: [url=https://github.com/5and5/BO1-StratTester]github.com/5and5/BO1-StratTester[/url]",
+      "requires": [],
+      "preview": "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/strat_tester/main.jpg",
+      "screenshots": [],
+      "size": 276237,
+      "changesGameFiles": false,
+      "addedAt": 1798721152,
+      "updatedAt": 1798721152,
+      "files": [
+        {
+          "root": "storage",
+          "path": "mods/Strat Tester/mod.ff",
+          "size": 276192,
+          "hash": "661FFAF6124EF46C",
+          "archive": 0,
+          "member": "Strat Tester/mod.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Strat Tester/mod.json",
+          "size": 45,
+          "hash": "ED9557A8EBD2F8ED",
+          "archive": 0,
+          "member": "Strat Tester/mod.json"
+        }
+      ],
+      "archives": [
+        {
+          "url": "https://github.com/5and5/BO1-StratTester/releases/download/v2.4/Strat.Tester.V2.4.zip",
+          "size": 276573,
+          "hash": "BBFDCB0BAE46509C"
+        }
+      ]
+    },
+    {
+      "id": "zombie_nuketown",
+      "type": "map",
+      "name": "Welcome to Nuketown",
+      "author": "Stendby, shippuden1592",
+      "version": "1.1",
+      "description": "A custom zombies map set in Nuketown.\n\n[list][*]Game modes: Classic, Gun Game, Sharpshooter and One in the Chamber[*]Perks from Black Ops II and III, and weapons from Modern Warfare 2[*]Bosses from Black Ops II and Black Ops Cold War[*]Paralyzer, Zap Guns and Wave Gun[*]A tactical nuke ending[/list]\n\nLoad Nuketown from Mods in the main menu, then start the map under Zombies. Press Esc if the loading film waits at its end. The first player picks the game options, then Start Game.",
+      "requires": [],
+      "preview": "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/zombie_nuketown/main.jpg",
+      "screenshots": [],
+      "size": 303404609,
+      "changesGameFiles": false,
+      "addedAt": 1798722821,
+      "updatedAt": 1798722821,
+      "files": [
+        {
+          "root": "storage",
+          "path": "mods/Nuketown/mod.arena",
+          "size": 122,
+          "hash": "E908809E595CD6B9",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/mod.arena"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Nuketown/mod.ff",
+          "size": 27105056,
+          "hash": "518727F28264D913",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/mod.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Nuketown/zombie_nuketown.ff",
+          "size": 65235200,
+          "hash": "FEA64930C648E5C0",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Nuketown/zombie_nuketown.iwd",
+          "size": 193608011,
+          "hash": "7B7976D58203C12B",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown.iwd"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Nuketown/video/zombie_nuketown_load.bik",
+          "size": 17456220,
+          "hash": "D3A33EA3CCC3E4CD",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-nuketown-1.1/zombie_nuketown_load.bik"
+        }
+      ]
+    },
+    {
+      "id": "zombie_perish",
+      "type": "map",
+      "name": "Perish",
+      "author": "HitmanVere",
+      "version": "1.1.1",
+      "description": "A custom zombies map set in the streets of New Paris.\n\n[list][*]Weapons from World War II, Infinite Warfare, Modern Warfare Remastered, Killing Floor 2 and Payday 2[*]Black Ops III characters[*]New enemies, buildables, time trials and dig sites[*]Ten perks, one of them custom[*]A long main easter egg and several smaller ones[/list]\n\nLoad Perish from Mods in the main menu, then start the map under Zombies.\n\nRelease page: [url=https://www.ugx-mods.com/forum/map-releases/120/perish-v1-1-1/16377/]ugx-mods.com[/url]",
+      "requires": [],
+      "preview": "https://raw.githubusercontent.com/CBServers/mods-index/37835fc8d9ccb7f6bd3f2607e7db98f8b9e5e255/items/bo1/zombie_perish/main.jpg",
+      "screenshots": [],
+      "size": 1142632142,
+      "changesGameFiles": false,
+      "addedAt": 1798722817,
+      "updatedAt": 1798722817,
+      "files": [
+        {
+          "root": "storage",
+          "path": "mods/Perish/mod.ff",
+          "size": 96762400,
+          "hash": "C24AE2A460FE492B",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/mod.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Perish/mod.json",
+          "size": 95,
+          "hash": "B328020C29149AF6",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/mod.json"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Perish/zombie_perish.ff",
+          "size": 131665728,
+          "hash": "2F49B4E8A92BE5A4",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish.ff"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Perish/zombie_perish.iwd",
+          "size": 819874391,
+          "hash": "E7AA474383173C2E",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish.iwd"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Perish/zombie_perish_vox.iwd",
+          "size": 78150032,
+          "hash": "F15A0F19A0126E88",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish_vox.iwd"
+        },
+        {
+          "root": "storage",
+          "path": "mods/Perish/video/zombie_perish_load.bik",
+          "size": 16179496,
+          "hash": "EA7A64DF5320481C",
+          "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish_load.bik"
+        }
+      ]
+    }
+  ]
+}
