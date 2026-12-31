@@ -14,36 +14,43 @@
         {
             "path": "mods/zm_octagonal/mod.all.sabl",
             "size": 92834016,
+            "hash": "E58249302A57ACFF",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.all.sabl"
         },
         {
             "path": "mods/zm_octagonal/mod.all.sabs",
             "size": 4792272,
+            "hash": "655EE40FA39BDB09",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.all.sabs"
         },
         {
             "path": "mods/zm_octagonal/mod.ff",
             "size": 49617536,
+            "hash": "AADCAEC0DDA16E17",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.ff"
         },
         {
             "path": "mods/zm_octagonal/mod.iwd",
             "size": 7457790,
+            "hash": "027268F04D8C4ACE",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.iwd"
         },
         {
             "path": "mods/zm_octagonal/mod.json",
             "size": 129,
+            "hash": "58FB23C6A32D0851",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.json"
         },
         {
             "path": "mods/zm_octagonal/octagonal.iwd",
             "size": 298192,
+            "hash": "205B25751100C702",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/octagonal.iwd"
         },
         {
             "path": "mods/zm_octagonal/zm_octagonal.ff",
             "size": 6708480,
+            "hash": "5D7D9A1703BFFFDC",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/zm_octagonal.ff"
         }
     ]

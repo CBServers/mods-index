@@ -13,61 +13,73 @@
         {
             "path": "mods/zm_StairwayToHell/CHANGELOG.md",
             "size": 6711,
+            "hash": "8AF6567E0E6D43E5",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/CHANGELOG.md"
         },
         {
             "path": "mods/zm_StairwayToHell/CREDITS.txt",
             "size": 455,
+            "hash": "5DBCCD5170DC3DFC",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/CREDITS.txt"
         },
         {
             "path": "mods/zm_StairwayToHell/mod.ff",
             "size": 110080,
+            "hash": "D1879FFA347FE935",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/mod.ff"
         },
         {
             "path": "mods/zm_StairwayToHell/mod.json",
             "size": 347,
+            "hash": "F00309A4E8546DBF",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/mod.json"
         },
         {
             "path": "mods/zm_StairwayToHell/README.md",
             "size": 2063,
+            "hash": "8F4B8E0F0DB3AB3E",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/README.md"
         },
         {
             "path": "mods/zm_StairwayToHell/zm_transit.ff",
             "size": 164036544,
+            "hash": "A33FD2BEBDA24B3C",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zm_transit.ff"
         },
         {
             "path": "mods/zm_StairwayToHell/zm_transit_patch.ff",
             "size": 724992,
+            "hash": "2E34C4736719A613",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zm_transit_patch.ff"
         },
         {
             "path": "mods/zm_StairwayToHell/zmb_kino_ai.all.sabl",
             "size": 23654080,
+            "hash": "1B5AFC73297CBDA5",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_kino_ai.all.sabl"
         },
         {
             "path": "mods/zm_StairwayToHell/zmb_kino_ai.all.sabs",
             "size": 32267248,
+            "hash": "444DC9EED95EF47D",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_kino_ai.all.sabs"
         },
         {
             "path": "mods/zm_StairwayToHell/zmb_kino_music.all.sabs",
             "size": 41900624,
+            "hash": "85A8F1B472234CE8",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_kino_music.all.sabs"
         },
         {
             "path": "mods/zm_StairwayToHell/zmb_sth_perks.all.sabl",
             "size": 50004032,
+            "hash": "4DDF3D76A239EE62",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_sth_perks.all.sabl"
         },
         {
             "path": "mods/zm_StairwayToHell/zmb_sth_perks.all.sabs",
             "size": 70896272,
+            "hash": "830DD4B2AFC9501A",
             "url": "https://github.com/CBServers/mods-index/releases/download/bo2-stairway-to-hell-1.4/zmb_sth_perks.all.sabs"
         }
     ]
