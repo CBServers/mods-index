@@ -1,0 +1,38 @@
+{
+    "id": "littlegods",
+    "type": "script",
+    "name": "littlegods-mod",
+    "author": "andr3xcl",
+    "version": "4.5.0_pre",
+    "description": "A mod menu for Black Ops II Zombies, in Spanish and English. It is a pack of scripts and is active in every zombies match you host.\n\nHold aim and press melee to open the menu, then pick a language.\n\nSource: [url=https://github.com/andr3xcl/littlegods-mod]github.com/andr3xcl/littlegods-mod[/url]",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "archives": [
+        {
+            "url": "https://github.com/andr3xcl/littlegods-mod/releases/download/v4.5.0_pre/v4.5.0_pre.zip",
+            "size": 130781,
+            "into": "raw/scripts/zm",
+            "helpers": [
+                "chat.gsc",
+                "funciones.gsc",
+                "healthbarV2.gsc",
+                "HealthBarZombie.gsc",
+                "legacy_mods_performance.gsc",
+                "night_mode.gsc",
+                "playsound.gsc",
+                "sqllocal.gsc",
+                "style_edge_animation.gsc",
+                "style_font_animation.gsc",
+                "style_font_position.gsc",
+                "style_menu.gsc",
+                "style_selector.gsc",
+                "style_shaders_menu.gsc",
+                "style_transparecy.gsc",
+                "topround.gsc",
+                "weapon.gsc"
+            ]
+        }
+    ]
+}
