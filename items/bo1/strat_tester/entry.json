@@ -1,0 +1,22 @@
+{
+    "id": "strat_tester",
+    "type": "mod",
+    "name": "Strat Tester",
+    "author": "TTS4life, 5and5, lveez, Zi0",
+    "version": "2.4",
+    "description": "A practice mod for Black Ops Zombies: set up a round, loadout and map state, then try a strategy.\n\n[list][*]Pick the start round, with a delay before it begins[*]500,000 points, and weapons and perks on spawn[*]Power, doors, barriers, Mystery Box location and power-ups under your control[*]Timers, zombies left, seconds per horde, health bar and zone name[/list]\n\nLoad it from Mods in the main menu, then pick a map under Zombies. Some settings need a level restart.\n\nAll features and console commands: [url=https://github.com/5and5/BO1-StratTester]github.com/5and5/BO1-StratTester[/url]",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "archives": [
+        {
+            "url": "https://github.com/5and5/BO1-StratTester/releases/download/v2.4/Strat.Tester.V2.4.zip",
+            "size": 276573,
+            "into": "mods",
+            "exclude": [
+                "Strat Tester/BO_StratTester.bat"
+            ]
+        }
+    ]
+}
