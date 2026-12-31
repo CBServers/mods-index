@@ -32,6 +32,117 @@
                 "style_transparecy.gsc",
                 "topround.gsc",
                 "weapon.gsc"
+            ],
+            "hash": "159C4C95E2922D93",
+            "contents": [
+                {
+                    "member": "chat.gsc",
+                    "path": "raw/scripts/zm/chat.gsc",
+                    "size": 3772,
+                    "hash": "9AA9B12267E49FC5"
+                },
+                {
+                    "member": "funciones.gsc",
+                    "path": "raw/scripts/zm/funciones.gsc",
+                    "size": 91754,
+                    "hash": "F30B96AC902AAD7F"
+                },
+                {
+                    "member": "healthbarV2.gsc",
+                    "path": "raw/scripts/zm/healthbarV2.gsc",
+                    "size": 9982,
+                    "hash": "4918B3B66913016C"
+                },
+                {
+                    "member": "HealthBarZombie.gsc",
+                    "path": "raw/scripts/zm/HealthBarZombie.gsc",
+                    "size": 34284,
+                    "hash": "85EE919C0D5512D2"
+                },
+                {
+                    "member": "legacy_mods_performance.gsc",
+                    "path": "raw/scripts/zm/legacy_mods_performance.gsc",
+                    "size": 18830,
+                    "hash": "D6EC5EE0E8237587"
+                },
+                {
+                    "member": "menu.gsc",
+                    "path": "raw/scripts/zm/menu.gsc",
+                    "size": 437731,
+                    "hash": "5CB4D10923DBB820"
+                },
+                {
+                    "member": "night_mode.gsc",
+                    "path": "raw/scripts/zm/night_mode.gsc",
+                    "size": 63445,
+                    "hash": "A7B47275C1593E04"
+                },
+                {
+                    "member": "playsound.gsc",
+                    "path": "raw/scripts/zm/playsound.gsc",
+                    "size": 9237,
+                    "hash": "70C75E93D5339622"
+                },
+                {
+                    "member": "sqllocal.gsc",
+                    "path": "raw/scripts/zm/sqllocal.gsc",
+                    "size": 113960,
+                    "hash": "1B25B06F2580308F"
+                },
+                {
+                    "member": "style_edge_animation.gsc",
+                    "path": "raw/scripts/zm/style_edge_animation.gsc",
+                    "size": 15889,
+                    "hash": "05848319F8FF57E3"
+                },
+                {
+                    "member": "style_font_animation.gsc",
+                    "path": "raw/scripts/zm/style_font_animation.gsc",
+                    "size": 9944,
+                    "hash": "48B685CA619B2A73"
+                },
+                {
+                    "member": "style_font_position.gsc",
+                    "path": "raw/scripts/zm/style_font_position.gsc",
+                    "size": 6862,
+                    "hash": "34435B305864A300"
+                },
+                {
+                    "member": "style_menu.gsc",
+                    "path": "raw/scripts/zm/style_menu.gsc",
+                    "size": 75995,
+                    "hash": "906A67B4C2AE2A16"
+                },
+                {
+                    "member": "style_selector.gsc",
+                    "path": "raw/scripts/zm/style_selector.gsc",
+                    "size": 88755,
+                    "hash": "709762EAEA0D87C7"
+                },
+                {
+                    "member": "style_shaders_menu.gsc",
+                    "path": "raw/scripts/zm/style_shaders_menu.gsc",
+                    "size": 11903,
+                    "hash": "5903047965050556"
+                },
+                {
+                    "member": "style_transparecy.gsc",
+                    "path": "raw/scripts/zm/style_transparecy.gsc",
+                    "size": 2770,
+                    "hash": "94A137B7828A95AE"
+                },
+                {
+                    "member": "topround.gsc",
+                    "path": "raw/scripts/zm/topround.gsc",
+                    "size": 8550,
+                    "hash": "4422A2E7785FE694"
+                },
+                {
+                    "member": "weapon.gsc",
+                    "path": "raw/scripts/zm/weapon.gsc",
+                    "size": 24278,
+                    "hash": "7FD9365174D30D30"
+                }
             ]
         }
     ]
