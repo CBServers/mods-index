@@ -1,0 +1,50 @@
+{
+    "id": "zm_octagonal",
+    "type": "map",
+    "name": "Octagonal Ascension",
+    "author": "HD Erick (BO2 remake), Psh (original map)",
+    "version": "1.2",
+    "description": "A BO2 remake of Psh's custom zombies map Octagonal Ascension, first released for World at War and Black Ops III. A challenging map: TranZit super sprinters, constant spawns, a fire boss zombie and a buyable ending for $50,000.\n\n[list][*]Perks including PhD Flopper, Electric Cherry, Who's Who and Amm-O-Matic[*]Extra power-ups such as Zombie Blood and Death Machine[/list]\n\nLoad Octagonal Ascension from Mods, then pick Play Octagonal SOLO or Play Octagonal CO-OP on the main menu. This is a beta.\n\nCredits: Psh (original map), sehteria, SadSlothXL, Pro7XT, Soldadoghost, Juninfalador, Zak, whydoesanyonecare, JezuzLizard. Source: [url=https://github.com/HDErick/Octagonal-Ascension-BO2]github.com/HDErick/Octagonal-Ascension-BO2[/url]",
+    "images": [
+        "main.png",
+        "gameplay.png"
+    ],
+    "requires": [],
+    "files": [
+        {
+            "path": "mods/zm_octagonal/mod.all.sabl",
+            "size": 92834016,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.all.sabl"
+        },
+        {
+            "path": "mods/zm_octagonal/mod.all.sabs",
+            "size": 4792272,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.all.sabs"
+        },
+        {
+            "path": "mods/zm_octagonal/mod.ff",
+            "size": 49617536,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.ff"
+        },
+        {
+            "path": "mods/zm_octagonal/mod.iwd",
+            "size": 7457790,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.iwd"
+        },
+        {
+            "path": "mods/zm_octagonal/mod.json",
+            "size": 129,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/mod.json"
+        },
+        {
+            "path": "mods/zm_octagonal/octagonal.iwd",
+            "size": 298192,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/octagonal.iwd"
+        },
+        {
+            "path": "mods/zm_octagonal/zm_octagonal.ff",
+            "size": 6708480,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo2-octagonal-ascension-1.2/zm_octagonal.ff"
+        }
+    ]
+}
