@@ -74,6 +74,8 @@ Hashes are XXH3-64 in the launcher's `utils::hash` format: the little-endian byt
 when it comes from a zip, `archive` (an index into the item's `archives: [{ url | parts, size, hash }]`) and
 `member` (its name in the zip). `size` is the installed size. Items without archives have no `archives` key.
 The workshop worker only serves items with archives to launchers that ask with `archives=1`.
+`type` is `map`, `mod` or `script`. In a script item, a file other scripts need has `"helper": true`. The worker
+only serves script items to launchers that ask with `scripts=1`.
 `addedAt` and `updatedAt` come from git history (unix seconds), ignoring the hash commits.
 
 ## Running locally

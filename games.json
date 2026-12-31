@@ -44,6 +44,7 @@
             "gameManifest": "cb-launcher/manifest/mw2.json",
             "clientManifests": ["iw4x.json"],
             "sweptFolders": [],
+            "scriptFolders": ["userraw/scripts"],
             "formerly": "iw4x"
         },
         "ghosts": {
@@ -53,6 +54,7 @@
             "gameManifest": "cb-launcher/manifest/ghosts.json",
             "clientManifests": ["iw6x.json", "iw6x-dev.json"],
             "sweptFolders": ["data"],
+            "scriptFolders": ["iw6/scripts"],
             "noUsermaps": true
         },
         "aw": {
@@ -62,6 +64,7 @@
             "gameManifest": "cb-launcher/manifest/aw.json",
             "clientManifests": ["s1x.json", "s1x-dev.json"],
             "sweptFolders": ["data"],
+            "scriptFolders": ["s1/scripts"],
             "noUsermaps": true
         },
         "mwr": {
@@ -70,7 +73,8 @@
             "defaultRoot": "game",
             "gameManifest": "cb-launcher/manifest/mwr.json",
             "clientManifests": ["h1-mod/files.json", "h1-mod/files-dev.json"],
-            "sweptFolders": ["cdata"]
+            "sweptFolders": ["cdata"],
+            "scriptFolders": ["h1-mod/scripts"]
         },
         "iw": {
             "name": "Call of Duty: Infinite Warfare",
@@ -78,7 +82,8 @@
             "defaultRoot": "game",
             "gameManifest": "cb-launcher/manifest/iw.json",
             "clientManifests": ["iw7-mod/files.json", "iw7-mod/files-dev.json"],
-            "sweptFolders": ["cdata"]
+            "sweptFolders": ["cdata"],
+            "scriptFolders": ["iw7-mod/custom_scripts"]
         },
         "mw2r": {
             "name": "Call of Duty: Modern Warfare 2 Campaign Remastered",
@@ -87,6 +92,7 @@
             "gameManifest": "cb-launcher-dev/manifest/mw2r.json",
             "clientManifests": ["h2-mod.json"],
             "sweptFolders": ["cdata"],
+            "scriptFolders": ["h2-mod/scripts", "scripts"],
             "noUsermaps": true
         },
         "waw": {
@@ -96,6 +102,7 @@
             "gameManifest": "cb-launcher/manifest/waw.json",
             "clientManifests": ["alt-launchers.json"],
             "sweptFolders": [],
+            "scriptFolders": ["raw/scripts"],
             "formerly": "t4"
         },
         "bo1": {
@@ -105,6 +112,7 @@
             "gameManifest": "cb-launcher/manifest/bo1.json",
             "clientManifests": ["alt-launchers.json"],
             "sweptFolders": [],
+            "scriptFolders": ["scripts", "raw/scripts"],
             "formerly": "t5"
         },
         "mw3": {
@@ -114,6 +122,7 @@
             "gameManifest": "cb-launcher/manifest/mw3.json",
             "clientManifests": ["alt-launchers.json"],
             "sweptFolders": [],
+            "scriptFolders": ["scripts"],
             "formerly": "iw5"
         },
         "bo2": {
@@ -123,6 +132,8 @@
             "gameManifest": "cb-launcher/manifest/bo2.json",
             "clientManifests": ["t6.json"],
             "sweptFolders": [],
+            "scriptFolders": ["scripts", "raw/scripts"],
+            "scriptTypes": ["gsc", "csc"],
             "formerly": "t6"
         }
     }
