@@ -1,0 +1,44 @@
+{
+    "id": "zombie_perish",
+    "type": "map",
+    "name": "Perish",
+    "author": "HitmanVere",
+    "version": "1.1.1",
+    "description": "A custom zombies map set in the streets of New Paris.\n\n[list][*]Weapons from World War II, Infinite Warfare, Modern Warfare Remastered, Killing Floor 2 and Payday 2[*]Black Ops III characters[*]New enemies, buildables, time trials and dig sites[*]Ten perks, one of them custom[*]A long main easter egg and several smaller ones[/list]\n\nLoad Perish from Mods in the main menu, then start the map under Zombies.\n\nRelease page: [url=https://www.ugx-mods.com/forum/map-releases/120/perish-v1-1-1/16377/]ugx-mods.com[/url]",
+    "images": [
+        "main.jpg"
+    ],
+    "requires": [],
+    "files": [
+        {
+            "path": "mods/Perish/mod.ff",
+            "size": 96762400,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/mod.ff"
+        },
+        {
+            "path": "mods/Perish/mod.json",
+            "size": 95,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/mod.json"
+        },
+        {
+            "path": "mods/Perish/zombie_perish.ff",
+            "size": 131665728,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish.ff"
+        },
+        {
+            "path": "mods/Perish/zombie_perish.iwd",
+            "size": 819874391,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish.iwd"
+        },
+        {
+            "path": "mods/Perish/zombie_perish_vox.iwd",
+            "size": 78150032,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish_vox.iwd"
+        },
+        {
+            "path": "mods/Perish/video/zombie_perish_load.bik",
+            "size": 16179496,
+            "url": "https://github.com/CBServers/mods-index/releases/download/bo1-perish-1.1.1/zombie_perish_load.bik"
+        }
+    ]
+}
